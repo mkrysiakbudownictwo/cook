@@ -3,3 +3,8 @@ node_modules/
 Thumbs.db
 *.compare.jpg
 compare.jpg
+__pycache__/
+cook/
+!skills/cook/
+*.blend
+*.blend1

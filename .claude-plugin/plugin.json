@@ -1,0 +1,7 @@
+{
+  "name": "cook",
+  "version": "1.0.0",
+  "description": "Dopracowuje zaakceptowaną wizualizację wnętrza w krótkich rundach: limit czasu, stałe wymiary, zgoda po każdej rundzie. Uruchamiany tylko komendą.",
+  "author": { "name": "mkrysiakbudownictwo, na podstawie Cook (Leon Lin)" },
+  "license": "MIT"
+}
